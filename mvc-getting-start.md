@@ -4,9 +4,9 @@ MVC is a new specification introduced in the upcoming Java EE 8. It is based on 
 
 ## Create a Maven web project from Java EE 7 archtype
 
-If you are using NetBeans IDE, created it directly following the IDE wizards.
+If you are using NetBeans IDE, created a Maven web project in IDE directly.
 
-It should included the Java EE 7 web artifact as dependency.
+It should include the Java EE 7 web artifact as the dependency.
 
 	<dependency>
 		<groupId>javax</groupId>
@@ -30,13 +30,13 @@ Add additional mvc api and the implemnetation dependencies.
 		<scope>runtime</scope>
 	</dependency>
 
-**ozark** is the default reference implemnetation of MVC 1.0 specificaiton, which will shipped with Glassfish 5. Currently it is still in active development, may be changed in the future.
+**ozark** is the default reference implemnetation of MVC 1.0 specificaiton, which will shipped with Glassfish 5. Currently it is still under active development, what we are using here may be changed in the future.
 
-Here we used Glassfish 4.1.1 as target deployment application server, so you should include them in the deployment package. When Java EE 8 is available, them can be removed.
+Here we used Glassfish 4.1.1 as target deployment application server, so you should include them in the deployment package. When Glassfish 5 is ready for Java EE 8, the two dependencies can be excluded.
 
 ## Activate the MVC application
 
-MVC reused the effort of JAXRS specificaiton, you can declare a custom `Application` as the application entry.
+MVC reuses the effort of JAXRS specificaiton, you can declare a custom `Application` as the application entry.
 
 	@ApplicationPath("mvc")
 	public class MvcConfig extends Application {
@@ -47,11 +47,11 @@ MVC reused the effort of JAXRS specificaiton, you can declare a custom `Applicat
 		}
 	}
 	
-`TaskController` is a controller, it acts the **C** in **MVC** pattern.
+`TaskController` is a controller, it acts as the **C** in **MVC** pattern.
 
 ## Controller
 
-MVC added a `@Controller` to declare a JAXES resource as Controller.
+MVC uses a `@Controller` annotation to declare a JAXES resource as Controller.
 
 
 	@Path("tasks")
@@ -76,9 +76,9 @@ MVC added a `@Controller` to declare a JAXES resource as Controller.
 		}
 	}
 
-`@View` annotation indicates the view(eg. JSP pages) a void method will return. `Models` is a contrainer to hold the models will be transfered to the view.
+`@View` annotation indicates the view(eg. JSP pages) a void method will return. `Models` is a contrainer to hold the model datas that will be transfered to the view.
 
-In this example, when you send a **GET** request to */ee8-mvc/mvc/tasks*, the `allTasks()` method will handling this request, then query tasks from database, and put the query results into a `Models` container, in the view pages you can access the data via **el** directly.
+In this example, when you send a **GET** request to */ee8-mvc/mvc/tasks*, the `allTasks()` method will handle this request, then find data(tasks by status here) from database, and put the query results into a `Models` container, in the view pages the model data can be accessed via **el** directly.
 
 The path(*/ee8-mvc/mvc/tasks*) is the combination of context path, mvc application path, and controller path.
 
@@ -133,7 +133,7 @@ Have a look at the `tasks.jpx` file, copy some snippets here.
 		</div>
 	</div>
 
-No surprise, just pure JSP files, I used xml form in my samples. By default the views should be input in the */WEB-INF/views* folders.
+No surprise, just pure JSP files, I used the JPS xml form in this sample. By default the views should be input in the */WEB-INF/views* folders.
 
 ## Source codes
 
