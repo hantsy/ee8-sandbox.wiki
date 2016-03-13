@@ -4,7 +4,7 @@ MVC is a new specification introduced in the upcoming Java EE 8. It is based on 
 
 ## Create a Maven web project from Java EE 7 archtype
 
-If you are using NetBeans IDE, created a Maven web project in IDE directly.
+If you are using NetBeans IDE, create a Maven based web project in IDE directly.
 
 It should include the Java EE 7 web artifact as the dependency.
 
@@ -143,5 +143,6 @@ No surprise, just pure JSP files, I used the JPS xml form in this sample. By def
 	
 2. Open the **mvc** project.
 3. Run it on Glassfish 4.1.1.
+4. After it is deployed and runging on Glassfish application server, navigate [http://localhost:8080/ee8-mvc/mvc/tasks](http://localhost:8080/ee8-mvc/mvc/tasks) in browser.
 
 ![https://github.com/hantsy/ee8-sandbox/wiki/mvc-tasks.png](https://github.com/hantsy/ee8-sandbox/wiki/mvc-tasks.png)
