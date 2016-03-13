@@ -84,7 +84,7 @@ The path(*/ee8-mvc/mvc/tasks*) is the combination of context path, mvc applicati
 
 ## View
 
-Have a look at the `tasks.jpx` file, copy some snippets here.
+Have a look at the `tasks.jspx` file, copy some snippets here.
 
 	<div class="col-md-4 col-xs-12">
 		<div class="panel panel-default">
