@@ -20,7 +20,7 @@ As introduced the feature pieces of the MVC specification, we have navigated mos
 ## View path desgin plan
 
 |Path|HTTP Method|View page|Descritption|
-|--|--|--|--|--|
+|---|---|---|---|---|
 |/tasks|GET|tasks.jspx| Task list view|
 |/tasks/new| GET| add.jspx| Display new creating task view|
 |/tasks| POST| redirect:tasks| Submit task form and redirect to task list view|
