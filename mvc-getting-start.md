@@ -2,6 +2,12 @@
 
 MVC is a new specification introduced in the upcoming Java EE 8. It is based on the existing JAXRS. I assume you have installed the latest Java 8, Glassfish 4.1.1, and NetBeans IDE.
 
+**At the moment I wrote down these posts, most of Java EE 8 specficitaions are still in the early disscussion stage, and MVC 1.0 is not finalized, maybe some changes are included in future. I will update the [Wiki pages](https://github.com/hantsy/ee8-sandbox/wiki/) and codes aglined with final Java EE 8 public release.**
+
+## Prequisition
+
+
+
 ## Create a Maven web project from Java EE 7 archtype
 
 If you are using NetBeans IDE, create a Maven based web project in IDE directly.
@@ -84,7 +90,7 @@ The path(*/ee8-mvc/mvc/tasks*) is the combination of context path, mvc applicati
 
 ## View
 
-Have a look at the `tasks.jspx` file, copy some snippets here.
+Have a look at the `tasks.jspx` file, copy some snippets here. The complete content, please checkout the source codes.
 
 	<div class="col-md-4 col-xs-12">
 		<div class="panel panel-default">
@@ -133,7 +139,7 @@ Have a look at the `tasks.jspx` file, copy some snippets here.
 		</div>
 	</div>
 
-No surprise, just pure JSP files, I used the JPS xml form in this sample. By default the views should be input in the */WEB-INF/views* folders.
+No surprise, just pure JSP files, I used the JPS xml form in this sample. By default the views should be put in the */WEB-INF/views* folder in projects.
 
 ## Source codes
 
@@ -143,6 +149,6 @@ No surprise, just pure JSP files, I used the JPS xml form in this sample. By def
 	
 2. Open the **mvc** project.
 3. Run it on Glassfish 4.1.1.
-4. After it is deployed and runging on Glassfish application server, navigate [http://localhost:8080/ee8-mvc/mvc/tasks](http://localhost:8080/ee8-mvc/mvc/tasks) in browser.
+4. After it is deployed and runging on the Glassfish application server, navigate [http://localhost:8080/ee8-mvc/mvc/tasks](http://localhost:8080/ee8-mvc/mvc/tasks) in your favorite browser.
 
 ![https://github.com/hantsy/ee8-sandbox/wiki/mvc-tasks.png](https://github.com/hantsy/ee8-sandbox/wiki/mvc-tasks.png)
