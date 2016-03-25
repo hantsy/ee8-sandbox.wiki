@@ -10,3 +10,4 @@ MVC is a new specification based on exiting JAXRS.
 * [Handling form submission](https://github.com/hantsy/ee8-sandbox/wiki/mvc-handle-form)
 * [Processing PUT and DELETE methods]
 * [Exception handling and form validation]
+* [Page navigation](https://github.com/hantsy/ee8-sandbox/wiki/mvc-page-nav)

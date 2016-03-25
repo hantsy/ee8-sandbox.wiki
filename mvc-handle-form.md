@@ -1,22 +1,13 @@
 #Handling form submission
 
-In the tranditional MVC applications, the most used http methods is **GET** and **POST**. POST method is usually used in the form submission, aka form post.
+In the tranditional MVC applications, the mostly-used HTML methods should **GET** and **POST**. POST method is usually used in the form submission, aka form post.
 
-## Page navigation
+In order to create a new task, you should follow the following page flow.
 
-In this demo, we are creating a simple task board.
+1. In the task list view, click **Add Task** button to enter the creating task view.
+2. Fill the fields of the task form and submit. It will return to task list view.
 
-1. When the appliation starts, it display the task list view.
-2. User can create a new task, the task creating view is displayed.
-3. When user input the task title and description, submit the form.
-4. If the task is submitted successfully, return the main task list view. The new created task should be in the list.
-5. If the task form data is invalid, show the validation errors.
-
-In fact we have saw the task list in the first post if have run this project successfully. 
-
-In this post, I will try to explain how to create a new task, the validation error handling will be explained in the further post.
-
-## Create a new task
+## Display the creating page
 
 Firstly display the task creating page.
 
@@ -63,6 +54,8 @@ The *add.jspx* page code snippets.
 Unlike other MVC frameworks, MVC 1.0 does not provides specific taglib for form field wrapping. Most of the codes are pure HTML codes and some addtional standard JSTL taglib in JSP specification.
 
 When the *Add Task* button is submitted, the form is submitted via POST method to the backend controller. 
+
+## Handling form submission
 
 Let's have a look at the controller how to process the form submission.
 
