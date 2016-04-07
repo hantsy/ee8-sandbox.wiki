@@ -1,28 +1,53 @@
 #Getting started with Java EE 8 MVC
 
-MVC is a new specification introduced in the upcoming Java EE 8. It is based on the existing JAXRS. I assume you have installed the latest Java 8, Glassfish 4.1.1, and NetBeans IDE.
+MVC is a new specification introduced in the upcoming Java EE 8. 
+
+It is based on the existing JAXRS. 
 
 **At the moment I wrote down these posts, most of Java EE 8 specficitaions are still in the early disscussion stage, and MVC 1.0 is not finalized, maybe some changes are included in future. I will update the [Wiki pages](https://github.com/hantsy/ee8-sandbox/wiki/) and codes aglined with final Java EE 8 public release.**
 
+I will use the latest Java 8, Glassfish 4.1.1, and NetBeans IDE for these posts and I will update the codes to Java EE 8 when it is ready.
+
 ## Prequisition
 
+* Oracle JDK 8 or OpenJDK 8
 
+  Oracle Java 8 is required, go to [Oracle Java website](http://java.oracle.com) to download it and install into your system. 
+     
+  Optionally, you can set **JAVA\_HOME** environment variable and add *&lt;JDK installation dir>/bin* in your **PATH** environment variable.
 
+* The latest Apache Maven
+   
+  Download the latest Apache Maven from [http://maven.apache.org](http://maven.apache.org), and uncompress it into your local system. 
+    
+  Optionally, you can set **M2\_HOME** environment varible, and also do not forget to append *&lt;Maven Installation dir>/bin* your **PATH** environment variable.  
+
+* NetBeans IDE
+ 
+  Download the latest NetBeans IDE from [http://www.netbeans.org](http://www.netbeans.org), and installed it into your local disk.
+  
+* Glassfish Application Server
+
+  Download the latest Glassfish from [Glassfish official website](http://glassfish.java.net). Currently the latest GA version is 4.1.1. Extracted it into your local disk.
+  
+*NOTE: You can download the JDK and NetBeans bundle from Oracle website instead of installing JDK and NetBeans IDE respectively.*    
+  
+After you installed all of these, starts NetBeans IDE, add Glassfish into NetBeans *Service*.
+  
 ## Create a Maven web project from Java EE 7 archtype
 
-If you are using NetBeans IDE, create a Maven based web project in IDE directly.
+If you are using NetBeans IDE, it is easy to create a Maven based Java EE 7 web project in IDE directly, and add the registered Glassfish as runtime server.
 
-It should include the Java EE 7 web artifact as the dependency.
+It should include Java EE 7 web artifact as the dependency.
 
 	<dependency>
 		<groupId>javax</groupId>
 		<artifactId>javaee-web-api</artifactId>
 		<version>7.0</version>
 		<scope>provided</scope>
-	</dependency>
+	</dependency>	
 	
-	
-Add additional mvc api and the implemnetation dependencies.
+Add additional MVC api and the implemnetation dependencies.
 
 	<dependency>
 		<groupId>javax.mvc</groupId>
@@ -38,11 +63,15 @@ Add additional mvc api and the implemnetation dependencies.
 
 **ozark** is the default reference implemnetation of MVC 1.0 specificaiton, which will shipped with Glassfish 5. Currently it is still under active development, what we are using here may be changed in the future.
 
-Here we used Glassfish 4.1.1 as target deployment application server, so you should include them in the deployment package. When Glassfish 5 is ready for Java EE 8, the two dependencies can be excluded.
+Here we used Glassfish 4.1.1 as target deployment application server, so you should include them in the deployment package. 
 
-## Activate the MVC application
+When the coming Glassfish 5 is ready for Java EE 8, the two dependencies can be excluded and removed from POM.
 
-MVC reuses the effort of JAXRS specificaiton, you can declare a custom `Application` as the application entry.
+## Declare the MVC application
+
+MVC does not reinvent the wheel, it reuses the effort of JAXRS specificaiton.
+
+Like activiating JAXRS application, You can declare a custom `Application` as our MVC application entry.
 
 	@ApplicationPath("mvc")
 	public class MvcConfig extends Application {
@@ -90,7 +119,7 @@ The path(*/ee8-mvc/mvc/tasks*) is the combination of context path, mvc applicati
 
 ## View
 
-Have a look at the `tasks.jspx` file, copy some snippets here. The complete content, please checkout the source codes.
+Have a look at the `tasks.jspx` file, I only copied some code snippets here, please checkout the source codes for details.
 
 	<div class="col-md-4 col-xs-12">
 		<div class="panel panel-default">
@@ -139,7 +168,9 @@ Have a look at the `tasks.jspx` file, copy some snippets here. The complete cont
 		</div>
 	</div>
 
-No surprise, just pure JSP files, I used the JPS xml form in this sample. By default the views should be put in the */WEB-INF/views* folder in projects.
+No surprise, just pure JSP files, I used the JSP xml form in this sample. 
+
+By default the views should be put in the */WEB-INF/views* folder in projects.
 
 ## Source codes
 
@@ -147,8 +178,8 @@ No surprise, just pure JSP files, I used the JPS xml form in this sample. By def
 
     [https://github.com/hantsy/ee8-sandbox/](https://github.com/hantsy/ee8-sandbox/)
 	
-2. Open the **mvc** project.
-3. Run it on Glassfish 4.1.1.
-4. After it is deployed and runging on the Glassfish application server, navigate [http://localhost:8080/ee8-mvc/mvc/tasks](http://localhost:8080/ee8-mvc/mvc/tasks) in your favorite browser.
+2. Open the **mvc** project in NetBeans IDE.
+3. Run it on Glassfish server.
+4. After it is deployed and running on the Glassfish application server, navigate [http://localhost:8080/ee8-mvc/mvc/tasks](http://localhost:8080/ee8-mvc/mvc/tasks) in your favorite browser.
 
-![https://github.com/hantsy/ee8-sandbox/wiki/mvc-tasks.png](https://github.com/hantsy/ee8-sandbox/wiki/mvc-tasks.png)
+    ![https://github.com/hantsy/ee8-sandbox/wiki/mvc-tasks.png](https://github.com/hantsy/ee8-sandbox/wiki/mvc-tasks.png)

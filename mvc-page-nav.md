@@ -25,17 +25,14 @@ We have used GET, POST, PUT, DELETE http methods to process basic CRUD operation
 |Navigation path|HTTP method|View page|Descritption|
 |---|---|---|---|---|
 |/tasks|GET|tasks.jspx| Task list view|
-|/tasks/new| GET| add.jspx| Display new creating task view|
+|/tasks/new| GET| add.jspx| Display new task view|
 |/tasks| POST| redirect:tasks| Submit task form, save task, and redirect to task list view|
 |/tasks/{id}/edit| GET| edit.jspx| Display edit task view|
 |/tasks/{id}| PUT| redirect:tasks| Submit task form, update task, and redirect to task list view|
 |/tasks/{id}| DELETE| redirect:tasks| Submit task form, delete task, and redirect to task list view|
 |/tasks/{id}/status| PUT| redirect:tasks| Submit task form, update task status, and redirect to task list view|
 
-As you see, the navigation paths are very similar with the paths for RESTful APIs.
-
-It is easy to understand and friendly.
-
+It is easy to understand. As you see, the navigation rules are very similar with the paths for RESTful APIs.
 
 ## Display views
 
@@ -67,6 +64,6 @@ When the form is submitted successfully, it will redirect to the target view pat
     [https://github.com/hantsy/ee8-sandbox/](https://github.com/hantsy/ee8-sandbox/)
 	
 2. Open the **mvc** project in NetBeans IDE.
-3. Run it on Glassfish 4.1.1.
+3. Run it on Glassfish.
 4. After it is deployed and runging on Glassfish application server, navigate [http://localhost:8080/ee8-mvc/mvc/tasks](http://localhost:8080/ee8-mvc/mvc/tasks) in browser.
 

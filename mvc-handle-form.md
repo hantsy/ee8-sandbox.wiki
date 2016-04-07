@@ -1,6 +1,8 @@
 #Handling form submission
 
-In the tranditional MVC applications, the mostly-used HTML methods should **GET** and **POST**. POST method is usually used in the form submission, aka form post.
+In the tranditional MVC applications, the mostly-used HTML methods should **GET** and **POST**. 
+
+POST method is usually used in the form submission, aka form post.
 
 In order to create a new task, you should follow the following page flow.
 
@@ -19,7 +21,7 @@ Firstly display the task creating page.
         return new Viewable("add.jspx");
     }
 
-**Viewable** is another approach to indicate a view path, I have motioned the **@View** annotation in the first post.
+`Viewable` is another approach to indicate a view path, I have motioned the `@View` annotation in the first post.
 
 The *add.jspx* page code snippets.
 
@@ -53,11 +55,11 @@ The *add.jspx* page code snippets.
 
 Unlike other MVC frameworks, MVC 1.0 does not provides specific taglib for form field wrapping. Most of the codes are pure HTML codes and some addtional standard JSTL taglib in JSP specification.
 
-When the *Add Task* button is submitted, the form is submitted via POST method to the backend controller. 
+When the **Add Task** button is clicked, the form is submitted via POST method to the backend controller. 
 
 ## Handling form submission
 
-Let's have a look at the controller how to process the form submission.
+Let's have a look at the controller to process the form submission.
 
     @POST
     public Response save(@Valid @BeanParam TaskForm form) {
@@ -123,4 +125,4 @@ When the form is submitted, the value of input field named `name` will be bound 
 4. After it is deployed and runging on Glassfish application server, navigate [http://localhost:8080/ee8-mvc/mvc/tasks](http://localhost:8080/ee8-mvc/mvc/tasks) in browser.
 5. Click the **Add Task** button and try to create a new task.
 
-![https://github.com/hantsy/ee8-sandbox/wiki/mvc-new-task.png](https://github.com/hantsy/ee8-sandbox/wiki/mvc-new-task.png)
+    ![https://github.com/hantsy/ee8-sandbox/wiki/mvc-new-task.png](https://github.com/hantsy/ee8-sandbox/wiki/mvc-new-task.png)
