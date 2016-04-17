@@ -1,10 +1,12 @@
 Welcome to the ee8-sandbox wiki!
 
-
-
 #MVC 1.0
 
 MVC is a new specification which will be introduced in Java EE 8 and it is based on the existing JAXRS specification.
+
+In the [Spring4 Sandbox](https://github.com/hantsy/spring4-sandbox/), I provided a simple **TaskBoard** sample to demonstrate Spring MVC with Apache Tiles, Thymeleaf, Freemarker etc.
+
+In order to introduce the features of MVC 1.0, I will try to port this sample and use Java EE 8 MVC to reimplement it.
 
 * [Getting started with MVC](https://github.com/hantsy/ee8-sandbox/wiki/mvc-getting-start)
 * [Page navigation](https://github.com/hantsy/ee8-sandbox/wiki/mvc-page-nav)
@@ -12,3 +14,9 @@ MVC is a new specification which will be introduced in Java EE 8 and it is based
 * [Processing PUT and DELETE methods](https://github.com/hantsy/ee8-sandbox/wiki/mvc-hidden-method)
 * [Exception handling and form validation](https://github.com/hantsy/ee8-sandbox/wiki/mvc-validation)
 
+#JSF 2.3
+
+JSF specification was updated in Java EE 8, compare to JSF 2.2, more compoments are aglined with CDI and support CDI's `@Inject`.
+
+* [Java 8 DateTime support]()
+* []

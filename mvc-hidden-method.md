@@ -98,21 +98,21 @@ If you have used Spring MVC before and I think you could know there is a `Hidden
 
 3. The `@PUT` method in the `TaskController`.
 
-    @PUT
-    @Path("{id}/status")
-    public Response updateStatus(@PathParam(value = "id") Long id, @NotNull @FormParam(value = "status") String status) {
-        log.log(Level.INFO, "updating status of the existed task@id:{0}, status:{1}", new Object[]{id, status});
+        @PUT
+        @Path("{id}/status")
+        public Response updateStatus(@PathParam(value = "id") Long id, @NotNull @FormParam(value = "status") String status) {
+            log.log(Level.INFO, "updating status of the existed task@id:{0}, status:{1}", new Object[]{id, status});
 
-        Task task = taskRepository.findById(id);
+            Task task = taskRepository.findById(id);
 
-        task.setStatus(Task.Status.valueOf(status));
+            task.setStatus(Task.Status.valueOf(status));
 
-        taskRepository.update(task);
+            taskRepository.update(task);
 
-        flashMessage.notify(Type.info, "Task status was updated successfully!");
+            flashMessage.notify(Type.info, "Task status was updated successfully!");
 
-        return Response.ok("redirect:tasks").build();
-    }
+            return Response.ok("redirect:tasks").build();
+        }
 
 ## Source codes
 

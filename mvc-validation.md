@@ -4,7 +4,7 @@ When submitting a form, it should validate the form data before it is stored in 
 
 ## Form binding and validation
 
-Like other frameworks, such as Spring MVC, Struts, Stripes, JSF etc. MVC provides the similiar progress to process form submission.
+Like  Spring MVC, Struts, Stripes, JSF etc. MVC provides the similiar progress to process form submission.
 
 1. Gather user input form data.
 2. Convert form data to the target form bean. If there are some conversion failure, it is possbile to stop the progress and notify user.
@@ -12,7 +12,9 @@ Like other frameworks, such as Spring MVC, Struts, Stripes, JSF etc. MVC provide
 4. Validate the form bean via **Bean Validation**.  If there are some constraint voilations, it is possbile to stop the progress and notify user.
 5. Continue to process form.
 
-MVC provides a `BindingResult` to gather the binding errors adn constraint voilations.
+MVC provides a `BindingResult` to gather all of the binding errors and constraint voilations in the request.
+
+## Handling form validation
 
 Inject it in the controller class.
 
@@ -39,8 +41,26 @@ In the controller method, add `@Valid` annotation on the methed parameters.
 
 If the validation is failed, the `isFailed` method should return `true`. 
 
-You can iterate all voilations(`validationResult.getAllViolations()`) and get the voilation details for each properties.
+You can iterate all voilations(`validationResult.getAllViolations()`) and gather the voilation details for each properties.
 
+Then display the error messages in the JSP pages.
+
+	<c:if test="${not empty errors}">
+		 <c:forEach items="${errors.errors}" var="error">
+		<div class="alert alert-danger alert-dismissible"
+			 role="alert">
+			<button type="button" class="close" data-dismiss="alert"
+					aria-label="Close">
+				<span aria-hidden="true"><![CDATA[&times;]]></span>
+			</button>
+			<p>${error.field}: ${error.message}</p>
+		</div>
+		</c:forEach>
+	</c:if>
+    
+## Handling exception
+
+    
 
 ## Source codes
 

@@ -4,9 +4,9 @@ MVC is a new specification introduced in the upcoming Java EE 8.
 
 It is based on the existing JAXRS. 
 
-**At the moment I wrote down these posts, most of Java EE 8 specficitaions are still in the early disscussion stage, and MVC 1.0 is not finalized, maybe some changes are included in future. I will update the [Wiki pages](https://github.com/hantsy/ee8-sandbox/wiki/) and codes aglined with final Java EE 8 public release.**
+**At the moment I wrote down these posts, most of Java EE 8 specficitaions are still in the early disscussion stage, and MVC 1.0 is also not finalized, maybe some changes are included in future. I will update the [Wiki pages](https://github.com/hantsy/ee8-sandbox/wiki/) and codes aglined with final Java EE 8 specficitaions when it is released.**
 
-I will use the latest Java 8, Glassfish 4.1.1, and NetBeans IDE for these posts and I will update the codes to Java EE 8 when it is ready.
+I will use the latest Java 8, Glassfish 4.1.1, and NetBeans IDE for these posts.
 
 ## Prequisition
 
@@ -26,13 +26,13 @@ I will use the latest Java 8, Glassfish 4.1.1, and NetBeans IDE for these posts 
  
   Download the latest NetBeans IDE from [http://www.netbeans.org](http://www.netbeans.org), and installed it into your local disk.
   
-* Glassfish Application Server
+* Glassfish Server
 
   Download the latest Glassfish from [Glassfish official website](http://glassfish.java.net). Currently the latest GA version is 4.1.1. Extracted it into your local disk.
   
 *NOTE: You can download the JDK and NetBeans bundle from Oracle website instead of installing JDK and NetBeans IDE respectively.*    
   
-After you installed all of these, starts NetBeans IDE, add Glassfish into NetBeans *Service*.
+After you installed all of these, start NetBeans IDE, add Glassfish into *Service* tab in NetBeans IDE.
   
 ## Create a Maven web project from Java EE 7 archtype
 
@@ -63,15 +63,15 @@ Add additional MVC api and the implemnetation dependencies.
 
 **ozark** is the default reference implemnetation of MVC 1.0 specificaiton, which will shipped with Glassfish 5. Currently it is still under active development, what we are using here may be changed in the future.
 
-Here we used Glassfish 4.1.1 as target deployment application server, so you should include them in the deployment package. 
+Here we used Glassfish 4.1.1 as target runtime, so you should include them in the deployment package. 
 
-When the coming Glassfish 5 is ready for Java EE 8, the two dependencies can be excluded and removed from POM.
+When Glassfish 5 is ready for Java EE 8, these two dependencies can be excluded and removed from POM.
 
 ## Declare the MVC application
 
 MVC does not reinvent the wheel, it reuses the effort of JAXRS specificaiton.
 
-Like activiating JAXRS application, You can declare a custom `Application` as our MVC application entry.
+Similar with activiating JAXRS application, You can declare a custom `Application` as our MVC application entry.
 
 	@ApplicationPath("mvc")
 	public class MvcConfig extends Application {
