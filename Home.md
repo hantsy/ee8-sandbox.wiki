@@ -16,7 +16,12 @@ In order to introduce the features of MVC 1.0, I will try to port this sample an
 
 #JSF 2.3
 
-JSF specification was updated in Java EE 8, compare to JSF 2.2, more compoments are aglined with CDI and support CDI's `@Inject`.
+JSF specification is updated in Java EE 8. 
+
+Compare to the previous 2.2, more effort focuses on aglining with CDI, more JSF artifacts support CDI's `@Inject`.
 
 * [Java 8 DateTime support]()
-* []
+* [Basic Websocket support]
+* [Bean validation improvement]
+* [Inject support in Converter, Validator and Behavor]
+* [CDIfy JSF facilities]

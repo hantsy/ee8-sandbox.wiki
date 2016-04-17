@@ -85,7 +85,7 @@ If you have used Spring MVC before and I think you could know there is a `Hidden
 
         }
         
-2. Add a hidden field named `_method` in the submitted form,  which value is the target HTTP method.
+2. Add a hidden field named `_method` in the form,  which value is the target HTTP method.
 
 		<form action="${markDoingUrl}" method="post">
 			<input type="hidden" name="_method" value="PUT"><jsp:text /></input>

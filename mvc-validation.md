@@ -60,7 +60,41 @@ Then display the error messages in the JSP pages.
     
 ## Handling exception
 
-    
+Like JAX-RS exception handling, you can handle exception via `ExceptionMapper` and display errors in the certain view.
+
+Create a custom `ExceptionMapper` and add annotation `@Provider`.
+
+    @Provider
+    public class TaskNotFoundExceptionMapper implements ExceptionMapper<TaskNotFoundException>{
+        
+        @Inject Logger log;
+        
+        @Inject Models models;
+
+        @Override
+        public Response toResponse(TaskNotFoundException exception) {
+            log.log(Level.INFO, "handling exception : TaskNotFoundException");
+            models.put("error", exception.getMessage());
+            return Response.status(Response.Status.NOT_FOUND).entity("error.jspx").build();
+        }     
+    }
+
+Different from JAX-RS, the entity value is the view that will be returned. In the *error.jspx* file, display the `error` model via EL directly.
+
+    <div class="container">
+        <div class="page-header">
+            <h1>Psst...something was wrong!</h1>
+        </div>
+        <div class="row">
+            <div class="col-md-12">
+                <p class="text-danger">${error}</p>
+            </div>
+        </div>
+    </div>
+
+When the `TaskNotFoundException` is caught, it will display the erorr like the following.
+
+![mvc error]((https://github.com/hantsy/ee8-sandbox/wiki/mvc-error.png))
 
 ## Source codes
 

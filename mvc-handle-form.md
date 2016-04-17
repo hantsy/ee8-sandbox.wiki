@@ -4,7 +4,7 @@ In the tranditional MVC applications, the mostly-used HTML methods should **GET*
 
 POST method is usually used in the form submission, aka form post.
 
-In order to create a new task, you should follow the following page flow.
+In order to create a new task, you should follow the flow.
 
 1. In the task list view, click **Add Task** button to enter the creating task view.
 2. Fill the fields of the task form and submit. It will return to task list view.
@@ -53,7 +53,7 @@ The *add.jspx* page code snippets.
 		</div>
 	</div>
 
-Unlike other MVC frameworks, MVC 1.0 does not provides specific taglib for form field wrapping. Most of the codes are pure HTML codes and some addtional standard JSTL taglib in JSP specification.
+Unlike other MVC frameworks, such as Spring MVC, MVC 1.0 does not provides specific taglib for form field wrapping. Most of the codes are pure HTML codes and some addtional standard JSTL taglib in JSP specification.
 
 When the **Add Task** button is clicked, the form is submitted via POST method to the backend controller. 
 

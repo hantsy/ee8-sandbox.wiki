@@ -2,10 +2,10 @@
 
 As introducing the feature pieces of the MVC specification, we have visited most of views in this demo. In fact, when you desgin a website, you should have a map for the page navigation among all views.
 
-## High level page navigation.
+## View navigation summary
 
-1. When the appliation starts, it display the task list view.
-2. User can create a new task, the task creating view is displayed.
+1. When the appliation starts up, it will display the task list view.
+2. User can create a new task by clicking the **New Task** button, the task creating view is displayed.
 3. When user input the task title and description, submit the form.
 	* If the task is submitted successfully, return the main task list view. The new created task should be in the list.
 	* If the task form data is invalid, show the validation errors.
@@ -18,7 +18,7 @@ As introducing the feature pieces of the MVC specification, we have visited most
 //todo add a graph to display the navigations
 ![]()
 
-## Navigation path definition
+## View navigation path definition
 
 We have used GET, POST, PUT, DELETE http methods to process basic CRUD operations, listed in the following table.
 
@@ -47,14 +47,22 @@ There are several approaches provided in MVC specification to navigate the view 
 		public Response someAction(){
 			 return Response.ok("redirect:tasks").build();
 		}
+		
+4. Return a `String` type value directly.	
+
+		public String someAction(){
+			 return "redirect:tasks";
+		}	
 
 The 1 and 2 are new added to the MVC specification, and the 3rd is reusing the existing JAXRS specification.		
 		
 ## POST-REDIRECT-GET pattern
 
-The new task form submission, edit task form submission follow the POST-REDIRECT-GET pattern.
+The new task form submission and edit task form submission follow the **POST-REDIRECT-GET** pattern.
 
-When the form is submitted successfully, it will redirect to the target view path, and perform a complete new GET request on the target view.
+1. When the form is submitted successfully, a form **POST** request is sent to the server.
+2. After the server received the request, and processed it, it will **REDIRECT** to the target view.
+3. And perform a new **GET** request on the target view.
  
 
 ## Source codes

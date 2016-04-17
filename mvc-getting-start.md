@@ -33,8 +33,22 @@ I will use the latest Java 8, Glassfish 4.1.1, and NetBeans IDE for these posts.
 *NOTE: You can download the JDK and NetBeans bundle from Oracle website instead of installing JDK and NetBeans IDE respectively.*    
   
 After you installed all of these, start NetBeans IDE, add Glassfish into *Service* tab in NetBeans IDE.
+
+## The Sample application
+
+To demonstrate the basic usage of MVC spection, I will port the task board sample which I have implemented in the [Spring4 Sandbox](https://github.com/hantsy/spring4-sandbox/) to demonstrate Spring MVC.
+
+Simply, it includes the following features.
+
+1. List tasks by status, display the tasks in 3 columns(like a simple kanban).
+2. Create a new task.
+3. Edit and update task.
+4. Update task stauts(move to different columns in the task list).
+5. Delete task if it is done.
   
-## Create a Maven web project from Java EE 7 archtype
+## Create a project skeleton 
+
+First of first, you should create a simple project skeleton as start point.
 
 If you are using NetBeans IDE, it is easy to create a Maven based Java EE 7 web project in IDE directly, and add the registered Glassfish as runtime server.
 
@@ -111,15 +125,15 @@ MVC uses a `@Controller` annotation to declare a JAXES resource as Controller.
 		}
 	}
 
-`@View` annotation indicates the view(eg. JSP pages) a void method will return. `Models` is a contrainer to hold the model datas that will be transfered to the view.
+`@View` annotation indicates the view(eg. JSP pages) a void method will return. 
 
-In this example, when you send a **GET** request to */ee8-mvc/mvc/tasks*, the `allTasks()` method will handle this request, then find data(tasks by status here) from database, and put the query results into a `Models` container, in the view pages the model data can be accessed via **el** directly.
+## Model
 
-The path(*/ee8-mvc/mvc/tasks*) is the combination of context path, mvc application path, and controller path.
+`Models` is a contrainer to hold the model datas that will be transfered to the view.
 
 ## View
 
-Have a look at the `tasks.jspx` file, I only copied some code snippets here, please checkout the source codes for details.
+Have a look at the `tasks.jspx` file, I just copied some code snippets here, please checkout the source codes for details.
 
 	<div class="col-md-4 col-xs-12">
 		<div class="panel panel-default">
@@ -171,6 +185,11 @@ Have a look at the `tasks.jspx` file, I only copied some code snippets here, ple
 No surprise, just pure JSP files, I used the JSP xml form in this sample. 
 
 By default the views should be put in the */WEB-INF/views* folder in projects.
+
+In this example, when you send a **GET** request to */ee8-mvc/mvc/tasks*, the `allTasks()` method will handle this request, then find data(tasks by status here) from database, and put the query results into a `Models` container, in the view pages the model data can be accessed via **el** directly.
+
+The path(*/ee8-mvc/mvc/tasks*) is the combination of context path, mvc application path, and controller path.
+
 
 ## Source codes
 
