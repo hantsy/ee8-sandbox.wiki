@@ -94,7 +94,7 @@ Different from JAX-RS, the entity value is the view that will be returned. In th
 
 When the `TaskNotFoundException` is caught, it will display the erorr like the following.
 
-![mvc error]((https://github.com/hantsy/ee8-sandbox/wiki/mvc-error.png))
+![mvc error](https://github.com/hantsy/ee8-sandbox/wiki/mvc-error.png)
 
 ## Source codes
 
