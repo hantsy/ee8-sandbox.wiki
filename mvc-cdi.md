@@ -13,27 +13,27 @@ The `AlertMessage` is an example.
 
 1. Declare a bean with `@RedirectScoped` annotation.
 
-	@RedirectScoped
-	@Named("flashMessage")
-	public class AlertMessage implements Serializable {}
+		@RedirectScoped
+		@Named("flashMessage")
+		public class AlertMessage implements Serializable {}
 
 2. Inject it into a Controller class.
 
-	@Inject
-    AlertMessage flashMessage;
+		@Inject
+		AlertMessage flashMessage;
 
 3. Access the bean properties in the view via EL.
 
-	<c:if test="${not empty flashMessage and not empty flashMessage.text}">
-		<div class="alert alert-${flashMessage.type} alert-dismissible"
-			 role="alert">
-			<button type="button" class="close" data-dismiss="alert"
-					aria-label="Close">
-				<span aria-hidden="true"><![CDATA[&times;]]></span>
-			</button>
-			<p>${flashMessage.text}</p>
-		</div>
-	</c:if>
+		<c:if test="${not empty flashMessage and not empty flashMessage.text}">
+			<div class="alert alert-${flashMessage.type} alert-dismissible"
+				 role="alert">
+				<button type="button" class="close" data-dismiss="alert"
+						aria-label="Close">
+					<span aria-hidden="true"><![CDATA[&times;]]></span>
+				</button>
+				<p>${flashMessage.text}</p>
+			</div>
+		</c:if>
 	
 It is easy to understand the code snippets.
 
