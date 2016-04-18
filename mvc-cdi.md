@@ -1,6 +1,6 @@
 #MVC and CDI
 
-In before posts, we have already use `@Inject` to inject bean into the Controller class. In fact, MVC embraced CDI internally. 
+In before posts, we have already use `@Inject` to inject CDI beans into the Controller class. In fact, MVC embraced CDI internally. 
 
 
 ##RedirectScoped
