@@ -7,7 +7,7 @@ Spring MVC provides `View` and `ViewResolver` to find view and render view. MVC 
 
 By default, **ozark** support tow built-in view engines to render **JSP** and **Facelets**, respectively.
 
-In the `org.glassfish.ozark.ext`([org.glassfish.ozark.ext](http://mvnrepository.com/search?q=org.glassfish.ozark.ext) in mvnrepository.org) package, **ozark** provides several `ViewEngine` implementations for the popular template.
+In the `org.glassfish.ozark.ext` (check [org.glassfish.ozark.ext](http://mvnrepository.com/search?q=org.glassfish.ozark.ext)) package, **ozark** provides several `ViewEngine` implementations for the popular template.
 
 * Thymeleaf
 * Freemarker
@@ -21,7 +21,7 @@ In the `org.glassfish.ozark.ext`([org.glassfish.ozark.ext](http://mvnrepository.
 
 ## Facelets
 
-Originally, **Facelets** is part of JSF specification, now it can be work as a standard template engine in MVC.
+Originally, **Facelets** is part of JSF specification, now it can be worked as a standard template engine in MVC.
 
 1. Activate **Facelets** in web.xml.
 
@@ -35,9 +35,9 @@ Originally, **Facelets** is part of JSF specification, now it can be work as a s
 			<url-pattern>*.xhtml</url-pattern>
 		</servlet-mapping>
 
-   We do not need **face-config.xml** here to activate JSF here.
+   We do not need **face-config.xml** file to activate JSF here.
    
-2. Convert all jsp files to facelets templates. Facelets supports **Composite View** pattern, we can define a template for all views.
+2. Convert all jsp files in the **mvc** sample to facelets template. Facelets supports **Composite View** pattern, we can define a template for all views.
 
 		<?xml version="1.0" encoding="UTF-8"?>
 		<!DOCTYPE html>
@@ -105,13 +105,13 @@ Originally, **Facelets** is part of JSF specification, now it can be work as a s
 			</f:view>
 		</html>
 
-   The template includes **header**, **footer** fragments, and the main content of all view extends from this template will be inserted in the **content** definition. 
+   The template includes **header** and **footer** fragments directly, it also define a **content** placeholder, in the extended views the content will be inserted in the **content** definition. 
 
    If you are familiar with JSF before, it is easy to understand the codes.
    
    Check out the codes and explore them yourself.
   
-3. Do not forget to change the postfix to **.xhtml** in the `TaskController`. eg. the view in  `allTasks` method.
+3. Do not forget to change the view postfix to **.xhtml** in the `TaskController`. eg. the view in  `allTasks` method.
 
 		@GET
 		@View("tasks.xhtml")
