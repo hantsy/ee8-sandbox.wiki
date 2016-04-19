@@ -7,7 +7,7 @@ Spring MVC provides `View` and `ViewResolver` to find view and render view. MVC 
 
 By default, **ozark** support tow built-in view engines to render **JSP** and **Facelets**, respectively.
 
-In the `org.glassfish.ozark.ext` package, **ozark** provides several `ViewEngine` implementations for the popular template.
+In the `org.glassfish.ozark.ext`([org.glassfish.ozark.ext](http://mvnrepository.com/search?q=org.glassfish.ozark.ext) in mvnrepository.org) package, **ozark** provides several `ViewEngine` implementations for the popular template.
 
 * Thymeleaf
 * Freemarker
