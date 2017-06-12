@@ -1,4 +1,4 @@
-#Page navigation
+# Page navigation(Routing)
 
 As introducing the feature pieces of the MVC specification, we have visited most of views in this demo. In fact, when you desgin a website, you should have a map for the page navigation among all views.
 
@@ -23,7 +23,7 @@ As introducing the feature pieces of the MVC specification, we have visited most
 We have used GET, POST, PUT, DELETE http methods to process basic CRUD operations, listed in the following table.
 
 |Navigation path|HTTP method|View page|Descritption|
-|---|---|---|---|---|
+|---------------|-----------|---------|------------|
 |/tasks|GET|tasks.jspx| Task list view|
 |/tasks/new| GET| add.jspx| Display new task view|
 |/tasks| POST| redirect:tasks| Submit task form, save task, and redirect to task list view|
