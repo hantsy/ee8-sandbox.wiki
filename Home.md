@@ -1,6 +1,8 @@
 Welcome to the ee8-sandbox wiki!
 
-#MVC 1.0
+# MVC 1.0
+
+**Update**: Unfortunately the Java EE export group decided to move MVC out of Java EE 8, and now it becomes a community based specification, more details please check the [JSR 371 specification page](https://jcp.org/en/jsr/detail?id=371).
 
 MVC is a new specification which will be introduced in Java EE 8 and it is based on the existing JAXRS specification.
 
@@ -18,7 +20,7 @@ In order to introduce the features of MVC 1.0, I will try to port this sample an
 * [Bean parameter conversion](https://github.com/hantsy/ee8-sandbox/wiki/mvc-bean-conversion)
 * [View engine](https://github.com/hantsy/ee8-sandbox/wiki/mvc-view-engine)
 
-#JSF 2.3
+# JSF 2.3
 
 JSF specification is updated in Java EE 8, JSF 2.3 is a maintained version. 
 
