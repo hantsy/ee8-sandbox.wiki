@@ -1,4 +1,4 @@
-#Page navigation
+# Page navigation(Routing)
 
 As introducing the feature pieces of the MVC specification, we have visited most of views in this demo. In fact, when you desgin a website, you should have a map for the page navigation among all views.
 
