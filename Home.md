@@ -26,39 +26,47 @@ JSF specification is updated in Java EE 8, JSF 2.3 is a maintained version.
 
 Compare to the previous 2.2, more effort focuses on aglining with CDI, more JSF facilities support CDI's `@Inject`.
 
-* [Java 8 DateTime support]()
-* [Websocket support]
-* [UIData improvements]
-* [Class level bean validation with f:valdiateWholeBean]
-* [Inject support in Converter, Validator and Behavor]
-* [CDI alginment]
-* [EL: more implict objects]
+* [Java 8 DateTime support]()(TODO)
+* [Websocket support](TODO)
+* [UIData improvements](TODO)
+* [Class level bean validation with f:valdiateWholeBean](TODO)
+* [Inject support in Converter, Validator and Behavor](TODO)
+* [CDI alginment](TODO)
+* [EL: more implict objects](TODO)
 
 ## CDI 2.0(JSR365)
 
 CDI reorganizes the specifications, and introduce Java SE platform support. 
 
-* [Java SE support]
-* [Event Priority]
-* [Async Events]
-* [Register Beans dynamicially]
-* [Configurators and Intercept Producers]
+* [Java SE support](TODO)
+* [Event Priority](TODO)
+* [Async Events](TODO)
+* [Register Beans dynamicially](TODO)
+* [Configurators and Intercept Producers](TODO)
 
 ## JPA 2.2 
 
 Add more alignments with Java 8, such as Java 8 DateTime APIs.
 
-* [Java 8 Datetime]
-* [Stream Result]
-* [CDI Alignments]
+* [Java 8 Datetime](TODO)
+* [Stream Result](TODO)
+* [CDI Alignments](TODO)
 
 ## JSON-B 1.0
 
+(TODO)
+
 ## Bean Validation 2.0
+
+(TODO)
 
 ## JAXRS 2.1
 
+(TODO)
+
 ## Security API 1.0
+
+(TODO)
 
  
 
