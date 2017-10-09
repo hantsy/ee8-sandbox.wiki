@@ -24,7 +24,7 @@ In order to introduce the features of MVC 1.0, I will try to port this sample an
 
 JSF specification is updated in Java EE 8, JSF 2.3 is a maintained version. 
 
-Compare to the previous 2.2, more effort focuses on aglining with CDI, more JSF facilities support CDI's `@Inject`.
+Compare to the previous 2.2, more effort focus on aligning with CDI specification. The advantage is more easy to use JSF with CDI in a Java EE 8 application, the disadvantage is the deeply integration with CDI will close doors to other DI container, such as Spring, you have to be stick on a old version. 
 
 * [Java 8 DateTime support]()(TODO)
 * [Websocket support](TODO)
