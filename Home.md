@@ -1,6 +1,6 @@
 Welcome to the ee8-sandbox wiki!
 
-## MVC 1.0
+## MVC 1.0(JSR371, cancelled)
 
 **Update**: Unfortunately the Java EE export group decided to move MVC out of Java EE 8, and now it becomes a community based specification, more details please check the [JSR 371 specification page](https://jcp.org/en/jsr/detail?id=371).
 
@@ -27,18 +27,38 @@ JSF specification is updated in Java EE 8, JSF 2.3 is a maintained version.
 Compare to the previous 2.2, more effort focuses on aglining with CDI, more JSF facilities support CDI's `@Inject`.
 
 * [Java 8 DateTime support]()
-* [Basic Websocket support]
-* [Bean validation improvement]
+* [Websocket support]
+* [UIData improvements]
+* [Class level bean validation with f:valdiateWholeBean]
 * [Inject support in Converter, Validator and Behavor]
-* [CDIfy JSF facilities]
+* [CDI alginment]
+* [EL: more implict objects]
 
 ## CDI 2.0(JSR365)
 
 CDI reorganizes the specifications, and introduce Java SE platform support. 
 
+* [Java SE support]
+* [Event Priority]
+* [Async Events]
+* [Register Beans dynamicially]
+* [Configurators and Intercept Producers]
+
 ## JPA 2.2 
 
 Add more alignments with Java 8, such as Java 8 DateTime APIs.
+
+* [Java 8 Datetime]
+* [Stream Result]
+* [CDI Alignments]
+
+## JSON-B 1.0
+
+## Bean Validation 2.0
+
+## JAXRS 2.1
+
+## Security API 1.0
 
  
 
